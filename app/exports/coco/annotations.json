@@ -1,0 +1,54 @@
+{
+  "annotations": [
+    {
+      "image": "f9f5cddbcbd3ce1ca2aed4f0813327cd",
+      "bbox": [
+        182,
+        2,
+        450,
+        397
+      ],
+      "label": "pain"
+    },
+    {
+      "image": "4ce095b5c0baa4e49885c77ad2ddec78",
+      "bbox": [
+        120,
+        7,
+        568,
+        442
+      ],
+      "label": "aizen"
+    },
+    {
+      "image": "file",
+      "bbox": [
+        154,
+        59,
+        510,
+        409
+      ],
+      "label": "batman"
+    },
+    {
+      "image": "file",
+      "bbox": [
+        591,
+        432,
+        9,
+        5
+      ],
+      "label": "batman"
+    },
+    {
+      "image": "wp6159904-john-wick-4k-wallpapers",
+      "bbox": [
+        78,
+        60,
+        534,
+        341
+      ],
+      "label": "john wick"
+    }
+  ]
+}
